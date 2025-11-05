@@ -4,6 +4,10 @@
 
 A Model Context Protocol (MCP) server that enables AI assistants to build, test, run, and manage Apple platform projects through natural language interactions.
 
+<a href="https://glama.ai/mcp/servers/@Stefan-Nitu/mcp-xcode">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Stefan-Nitu/mcp-xcode/badge" alt="Xcode MCP server" />
+</a>
+
 ## Version: 0.6.0
 
 ## Purpose
